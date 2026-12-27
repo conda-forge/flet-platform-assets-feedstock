@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "1.2.0"
+  version: "1.2.2"
 
 package:
   name: flet-platform-assets
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/f/flet-platform-assets/flet_platform_assets-${{ version }}.tar.gz
-  sha256: 9928fce908697fc55eb9602c83b12a51a9eb471ecee76c242324bfa4e1d55fa8
+  sha256: d27034380b2f3430462aca866240970ab849c3975d1bfd1a98226a9df287defd
 
 build:
   number: 0
